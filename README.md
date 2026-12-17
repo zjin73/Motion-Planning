@@ -1,4 +1,11 @@
 # Motion Planning
+
+## Multi-Panda Generative Planning Code
+
+[Core implementation, 1/2/3/4/5/6/8-arm scene configurations, and illustrated results](panda_core_code_and_effects_20261217/README.md)
+
+This source delivery includes 14 scene/trajectory images. Experiment datasets, pretrained weights, robot assets, and default demo scripts are not bundled; see the linked README for runtime requirements.
+
 > Actually，which is my main works for Master degree 
 ## what's the theame or keywords about my Master Research?
 > - Manipulator focus on dual-arm based on free-flying coordinate
